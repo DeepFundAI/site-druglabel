@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>US FDA 21 CFR 201.66 OTC Drug Facts Typography & Hairline Guide</title>
+  <meta name="description" content="Reference 21 CFR 201.66 Drug Facts section order, (d)(8) hairline exceptions, (d)(9) Directions tables, and (c)(8) Drug vs Cosmetic rules.">
+  <link rel="canonical" href="https://druglabel.deepfundai.com/fda-otc-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="US FDA 21 CFR 201.66 OTC Drug Facts Typography & Hairline Guide">
+  <meta property="og:description" content="Reference 21 CFR 201.66 Drug Facts section order, (d)(8) hairline exceptions, (d)(9) Directions tables, and (c)(8) Drug vs Cosmetic rules.">
+  <meta property="og:url" content="https://druglabel.deepfundai.com/fda-otc-guide/">
+  <meta property="og:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US FDA 21 CFR 201.66 OTC Drug Facts Typography & Hairline Guide">
+  <meta name="twitter:description" content="Reference 21 CFR 201.66 Drug Facts section order, (d)(8) hairline exceptions, (d)(9) Directions tables, and (c)(8) Drug vs Cosmetic rules.">
+  <meta name="twitter:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/druglabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DrugLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://druglabel.deepfundai.com/fda-otc-guide/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Reference 21 CFR 201.66 Drug Facts section order, (d)(8) hairline exceptions, (d)(9) Directions tables, and (c)(8) Drug vs Cosmetic rules."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">DL</span>
+        <span>
+          <span class="brand-title">DrugLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 201.66 OTC Drug Facts Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">OTC Workbench</a>
+        <a class="nav-pill" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill active" href="../fda-otc-guide/">21 CFR 201.66 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>US FDA 21 CFR 201.66 OTC Drug Facts Compliance Reference</h1>
+        <p>Exact statutory section order, typography specs, (d)(8) hairline exceptions, (c)(8) Drug vs Cosmetic inactive order, and (d)(10) Modified Small-Package rules.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">21 CFR 201.66</span>
+        <span class="badge ok">21 CFR 701.3 Dual-Mode</span>
+        <span class="badge neutral">Zero Hyphenation (d)(7)</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">1. Three Official 21 CFR 201.66 Label Formats</h2>
+      <div class="guide-grid" id="formatCompareGrid"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Mandatory Top-to-Bottom Section Order &amp; Capitalization ((c)(1)-(9), (d)(6))</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>#</th><th>Exact Statutory Heading (Bold Italic)</th><th>Citation</th><th>Rule Notes</th></tr>
+          </thead>
+          <tbody id="sectionOrderBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">3. Warnings Subheading Sequence &amp; (d)(8) Hairline Exception Matrix</h2>
+      <p class="muted-txt">A 0.5pt horizontal hairline immediately follows the title and precedes every (c)(5) subheading EXCEPT paragraphs (c)(5)(ii)(A) through (c)(5)(ii)(G) (Reye's syndrome, Allergy/Asthma alert, Flammable, Choking, Liver/Stomach bleeding, Sore throat, and Dosage warnings).</p>
+      <div class="table-wrap mt-8">
+        <table class="data-table">
+          <thead>
+            <tr><th>Order</th><th>Subheading / Alert</th><th>Citation</th><th>(d)(8) Hairline Requirement</th></tr>
+          </thead>
+          <tbody id="warningsOrderBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">4. Interactive Inactive Ingredients Order Checker ((c)(8) vs 21 CFR 701.3)</h2>
+      <div class="form-grid">
+        <label class="field">Product Category Mode
+          <select id="guideInactiveMode">
+            <option value="drug-only">OTC Drug Only — Strict A-Z Alphabetical (21 CFR 201.66(c)(8))</option>
+            <option value="drug-cosmetic">OTC Drug + Cosmetic — Descending Predominance (21 CFR 701.3)</option>
+          </select>
+        </label>
+        <div class="field" style="justify-content:flex-end;">
+          <button type="button" class="btn btn-primary" id="guideSortAlphaBtn">Sort Input Strictly A-Z</button>
+        </div>
+      </div>
+      <label class="field span-full mt-8">Comma-Separated Inactive Ingredients
+        <textarea id="guideInactiveInput">water, glycerin, carbomer, aloe barbadensis leaf juice, tocopherol</textarea>
+      </label>
+      <div class="status-line mt-8" id="guideInactiveResult">Checking...</div>
+    </section>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+    <div>DrugLabel Local v1.0.1 · 100% Client-Side · Zero Formulation Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-guide.mjs?v=1.0.1"></script>
+</body>
+</html>

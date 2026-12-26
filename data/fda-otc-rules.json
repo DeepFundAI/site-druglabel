@@ -1,0 +1,109 @@
+{
+  "standard": "21 CFR 201.66 (US FDA OTC Drug Facts)",
+  "version": "2026-cfr-baseline",
+  "titleRules": {
+    "standardTitle": "Drug Facts",
+    "continuedPrefix": "Drug Facts",
+    "continuedSuffix": " (continued)",
+    "continuedSuffixWeight": "regular",
+    "standardTitlePt": 14,
+    "standardContinuedPt": 8,
+    "modifiedTitlePt": 9,
+    "modifiedContinuedPt": 7
+  },
+  "sectionOrder": [
+    { "id": "active_ingredients", "singular": "Active ingredient", "plural": "Active ingredients", "rightSingular": "Purpose", "rightPlural": "Purposes", "citation": "21 CFR 201.66(c)(2)-(3), (d)(6)", "required": true },
+    { "id": "uses", "singular": "Use", "plural": "Uses", "citation": "21 CFR 201.66(c)(4)", "required": true },
+    { "id": "warnings", "singular": "Warnings", "plural": "Warnings", "citation": "21 CFR 201.66(c)(5), (d)(6)", "required": true, "noSameLineContent": true },
+    { "id": "directions", "singular": "Directions", "plural": "Directions", "citation": "21 CFR 201.66(c)(6), (d)(9)", "required": true },
+    { "id": "other_info", "singular": "Other information", "plural": "Other information", "citation": "21 CFR 201.66(c)(7)", "required": false },
+    { "id": "inactive_ingredients", "singular": "Inactive ingredients", "plural": "Inactive ingredients", "citation": "21 CFR 201.66(c)(8)", "required": true },
+    { "id": "questions", "singular": "Questions?", "plural": "Questions or comments?", "citation": "21 CFR 201.66(c)(9)", "required": false, "phoneMinPt": 6, "phoneBold": true }
+  ],
+  "warningSubheadings": [
+    { "id": "route", "order": 1, "citation": "21 CFR 201.66(c)(5)(i)", "label": "Route of administration", "presets": ["For external use only", "For rectal use only", "For vaginal use only"], "noPrecedingHairline": true, "isFirstWarningLine": true },
+    { "id": "alert_reyes", "order": 2, "citation": "21 CFR 201.66(c)(5)(ii)(A)", "label": "Reye's syndrome:", "noPrecedingHairline": true },
+    { "id": "alert_allergy", "order": 3, "citation": "21 CFR 201.66(c)(5)(ii)(B)", "label": "Allergy alert:", "noPrecedingHairline": true },
+    { "id": "alert_asthma", "order": 4, "citation": "21 CFR 201.66(c)(5)(ii)(B)", "label": "Asthma alert:", "noPrecedingHairline": true },
+    { "id": "alert_flammable", "order": 5, "citation": "21 CFR 201.66(c)(5)(ii)(C)", "label": "Flammable:", "noPrecedingHairline": true },
+    { "id": "alert_choking", "order": 6, "citation": "21 CFR 201.66(c)(5)(ii)(D)", "label": "Choking:", "noPrecedingHairline": true },
+    { "id": "alert_liver", "order": 7, "citation": "21 CFR 201.66(c)(5)(ii)(E)", "label": "Liver warning:", "noPrecedingHairline": true },
+    { "id": "alert_stomach", "order": 8, "citation": "21 CFR 201.66(c)(5)(ii)(E)", "label": "Stomach bleeding warning:", "noPrecedingHairline": true },
+    { "id": "alert_sore_throat", "order": 9, "citation": "21 CFR 201.66(c)(5)(ii)(F)", "label": "Sore throat warning:", "noPrecedingHairline": true },
+    { "id": "alert_dosage", "order": 10, "citation": "21 CFR 201.66(c)(5)(ii)(G)", "label": "Dosage warning:", "noPrecedingHairline": true },
+    { "id": "alert_std", "order": 11, "citation": "21 CFR 201.66(c)(5)(ii)(H)", "label": "Sexually transmitted diseases (STDs) alert:", "noPrecedingHairline": false },
+    { "id": "do_not_use", "order": 12, "citation": "21 CFR 201.66(c)(5)(iii)", "label": "Do not use", "noPrecedingHairline": false },
+    { "id": "ask_doctor", "order": 13, "citation": "21 CFR 201.66(c)(5)(iv)", "label": "Ask a doctor before use if you have", "altLabel": "Ask a doctor before use if the child has", "noPrecedingHairline": false },
+    { "id": "ask_pharmacist", "order": 14, "citation": "21 CFR 201.66(c)(5)(v)", "label": "Ask a doctor or pharmacist before use if you are", "noPrecedingHairline": false },
+    { "id": "when_using", "order": 15, "citation": "21 CFR 201.66(c)(5)(vi)", "label": "When using this product", "noPrecedingHairline": false },
+    { "id": "stop_use", "order": 16, "citation": "21 CFR 201.66(c)(5)(vii)", "label": "Stop use and ask a doctor if", "noPrecedingHairline": false },
+    { "id": "other_monograph", "order": 17, "citation": "21 CFR 201.66(c)(5)(viii)", "label": "Additional monograph warning", "noPrecedingHairline": false },
+    { "id": "pregnancy", "order": 18, "citation": "21 CFR 201.66(c)(5)(ix) / 201.63(a)", "label": "If pregnant or breast-feeding,", "noPrecedingHairline": false },
+    { "id": "keep_out_children", "order": 19, "citation": "21 CFR 201.66(c)(5)(x) / 330.1(g)", "label": "Keep out of reach of children.", "noPrecedingHairline": false }
+  ],
+  "formats": [
+    {
+      "id": "standard-box",
+      "name": "Standard Box (21 CFR 201.66(d)(1)-(9))",
+      "outerBarPt": 2.5,
+      "sectionBarPt": 2.5,
+      "hairlinePt": 0.5,
+      "hairlineInsetPt": 4.0,
+      "titlePt": 14,
+      "headingPt": 8,
+      "subheadingPt": 6,
+      "bodyPt": 6,
+      "minLeadingPt": 6.5,
+      "bulletPt": 5,
+      "maxCharsPerInch": 39,
+      "inlineBullets": false
+    },
+    {
+      "id": "modified-small",
+      "name": "Modified Small-Package (21 CFR 201.66(d)(10))",
+      "outerBarPt": 1.5,
+      "sectionBarPt": 1.5,
+      "hairlinePt": 0.5,
+      "hairlineInsetPt": 3.0,
+      "titlePt": 9,
+      "headingPt": 7,
+      "subheadingPt": 6,
+      "bodyPt": 6,
+      "minLeadingPt": 6.2,
+      "bulletPt": 4.2,
+      "maxCharsPerInch": 39,
+      "inlineBullets": true,
+      "allowsBorderlessContrast": true
+    },
+    {
+      "id": "two-panel",
+      "name": "Two-Panel Continuation (21 CFR 201.66(d)(5))",
+      "outerBarPt": 2.5,
+      "sectionBarPt": 2.5,
+      "hairlinePt": 0.5,
+      "hairlineInsetPt": 4.0,
+      "titlePt": 14,
+      "continuedTitlePt": 8.5,
+      "headingPt": 8,
+      "subheadingPt": 6,
+      "bodyPt": 6,
+      "minLeadingPt": 6.5,
+      "bulletPt": 5,
+      "maxCharsPerInch": 39,
+      "inlineBullets": false
+    }
+  ],
+  "inactiveModes": [
+    {
+      "id": "drug-only",
+      "name": "OTC Drug Only (21 CFR 201.66(c)(8))",
+      "rule": "List inactive ingredients strictly in alphabetical order (A to Z)."
+    },
+    {
+      "id": "drug-cosmetic",
+      "name": "OTC Drug + Cosmetic (21 CFR 701.3(a)/(f))",
+      "rule": "List cosmetic/dual-product inactive ingredients in descending order of predominance."
+    }
+  ],
+  "directionsTableMinRows": 3
+}

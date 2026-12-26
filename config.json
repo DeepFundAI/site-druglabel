@@ -1,0 +1,12 @@
+{
+  "appName": "DrugLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "21 CFR 201.66 (US FDA OTC Drug Facts)",
+    "21 CFR 701.3 (OTC Drug + Cosmetic Inactive Ingredients)"
+  ],
+  "disclaimer": "Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice."
+}

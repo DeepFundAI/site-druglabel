@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>DrugLabel Local | US FDA 21 CFR 201.66 OTC Drug Facts Maker</title>
+  <meta name="description" content="Free 100% client-side US FDA 21 CFR 201.66 OTC Drug Facts label generator with Standard, Modified, Two-Panel, and vector PDF exports.">
+  <link rel="canonical" href="https://druglabel.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DrugLabel Local | US FDA 21 CFR 201.66 OTC Drug Facts Maker">
+  <meta property="og:description" content="Free 100% client-side US FDA 21 CFR 201.66 OTC Drug Facts label generator with Standard, Modified, Two-Panel, and vector PDF exports.">
+  <meta property="og:url" content="https://druglabel.deepfundai.com/">
+  <meta property="og:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DrugLabel Local | US FDA 21 CFR 201.66 OTC Drug Facts Maker">
+  <meta name="twitter:description" content="Free 100% client-side US FDA 21 CFR 201.66 OTC Drug Facts label generator with Standard, Modified, Two-Panel, and vector PDF exports.">
+  <meta name="twitter:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/druglabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DrugLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://druglabel.deepfundai.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free 100% client-side US FDA 21 CFR 201.66 OTC Drug Facts label generator with Standard, Modified, Two-Panel, and vector PDF exports."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="./">
+        <span class="brand-mark">DL</span>
+        <span>
+          <span class="brand-title">DrugLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 201.66 OTC Drug Facts Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill active" href="./">OTC Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="./fda-otc-guide/">21 CFR 201.66 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>US FDA 21 CFR 201.66 OTC Drug Facts Label Generator</h1>
+        <p>100% client-side vector prepress for Standard Box, Modified Small-Package, and Two-Panel Continuation OTC labels. Zero watermark, zero upload, zero login.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">21 CFR 201.66</span>
+        <span class="badge ok">$0 · Zero Watermark</span>
+        <span class="badge neutral">US Letter &amp; 4"x6" Thermal</span>
+      </div>
+    </section>
+
+    <div class="grid-main">
+      <div>
+        <section class="card">
+          <h2 class="card-title">1. Quick US OTC Presets &amp; Official Format</h2>
+          <div class="chip-group" id="presetChips"></div>
+          <div class="sub-label">Official 21 CFR 201.66 Format</div>
+          <div class="chip-group">
+            <button type="button" class="chip active" data-format="standard-box">Standard Box ((d)(1)-(9))</button>
+            <button type="button" class="chip" data-format="modified-small">Modified Small-Package ((d)(10))</button>
+            <button type="button" class="chip" data-format="two-panel">Two-Panel Continuation ((d)(5))</button>
+          </div>
+          <div class="check-row">
+            <span class="muted-txt"><strong>Bullet Shape (5pt):</strong></span>
+            <button type="button" class="chip active" data-bullet="square">Solid Square (■)</button>
+            <button type="button" class="chip" data-bullet="circle">Solid Circle (●)</button>
+          </div>
+          <div class="check-row" id="modifiedOptionsRow" style="display:none;">
+            <label class="check-label"><input type="checkbox" id="borderlessContrast"> Borderless High-Contrast Barrier (21 CFR 201.66(d)(10)(v))</label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">2. Product Identity, Active Ingredients &amp; Uses <span class="badge ok" id="activeOrderBadge">A-Z Order Verified</span></h2>
+          <div class="form-grid">
+            <label class="field">Product Name (Required)<input type="text" id="productName" placeholder="SPF 30 Mineral Sunscreen Lotion"></label>
+            <label class="field">Net Weight / Count<input type="text" id="netWeight" placeholder="3.4 fl oz (100 mL)"></label>
+          </div>
+          <div class="sub-label">Active Ingredient(s) &amp; Purpose(s) — Auto-Sorted A to Z when &gt;1 ((d)(6))</div>
+          <div class="row-editor" id="activeRowsHost"></div>
+          <div class="mt-8"><button type="button" class="btn btn-sm" id="btnAddActive">+ Add Active Ingredient</button></div>
+          <label class="field span-full mt-10">Use / Uses (one bullet per line or semicolon-separated)<textarea id="usesInput" placeholder="helps prevent sunburn"></textarea></label>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">3. Warnings — Strict 21 CFR 201.66(c)(5) Order &amp; (d)(8) Hairlines</h2>
+          <div class="form-grid">
+            <label class="field">(i) Route Line (Bold, e.g. For external use only)<input type="text" id="warnRoute" placeholder="For external use only"></label>
+            <label class="field">(ii)(C) Flammable: (No preceding hairline)<input type="text" id="warnFlammable" placeholder="Keep away from heat or flame."></label>
+            <label class="field span-full">(ii)(E) Liver warning: (No preceding hairline)<textarea id="warnLiver" placeholder="Leave blank if not applicable"></textarea></label>
+            <label class="field">(ii)(B) Allergy alert: (No preceding hairline)<input type="text" id="warnAllergy"></label>
+            <label class="field">(ii)(E) Stomach bleeding warning: (No hairline)<input type="text" id="warnStomach"></label>
+            <label class="field">(ii)(A) Reye's syndrome: (No preceding hairline)<input type="text" id="warnReyes"></label>
+            <label class="field">(iii) Do not use (0.5pt hairline above)<input type="text" id="warnDoNotUse"></label>
+            <label class="field">(iv) Ask a doctor before use if you have<input type="text" id="warnAskDoctor"></label>
+            <label class="field">(v) Ask a doctor or pharmacist before use if you are<input type="text" id="warnAskPharmacist"></label>
+            <label class="field span-full">(vi) When using this product<input type="text" id="warnWhenUsing"></label>
+            <label class="field span-full">(vii) Stop use and ask a doctor if<input type="text" id="warnStopUse"></label>
+            <label class="field">(ix) If pregnant or breast-feeding, (§ 201.63)<input type="text" id="warnPregnancy"></label>
+            <label class="field">(x) Keep out of reach of children. (§ 330.1)<input type="text" id="warnKeepOut"></label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">4. Directions, Inactive Ingredients &amp; Questions <span class="badge neutral" id="directionsModeBadge">Standard List</span></h2>
+          <div class="sub-label">Directions — 3+ rows automatically render a 2-Column Table per 21 CFR 201.66(d)(9)</div>
+          <div class="row-editor" id="directionRowsHost"></div>
+          <div class="mt-8"><button type="button" class="btn btn-sm" id="btnAddDirection">+ Add Age / Dosage Row</button></div>
+
+          <label class="field span-full mt-10">Other information (Optional, e.g. storage temperature °C / °F)<textarea id="otherInfoInput"></textarea></label>
+
+          <div class="sub-label">Inactive Ingredients Mode (21 CFR 201.66(c)(8) vs 21 CFR 701.3)</div>
+          <div class="chip-group">
+            <button type="button" class="chip active" data-inactive-mode="drug-only">OTC Drug Only (Strict A-Z)</button>
+            <button type="button" class="chip" data-inactive-mode="drug-cosmetic">OTC Drug + Cosmetic (§ 701.3 Predominance)</button>
+            <button type="button" class="btn btn-sm" id="btnSortInactiveAlpha">Sort A-Z</button>
+          </div>
+          <label class="field span-full mt-8">Inactive ingredients (comma-separated)<textarea id="inactiveInput"></textarea></label>
+
+          <div class="form-grid-3 mt-10">
+            <label class="field">Questions Heading<select id="questionsHeading"><option value="Questions?">Questions?</option><option value="Questions or comments?">Questions or comments?</option></select></label>
+            <label class="field">Phone (min 6pt Bold)<input type="text" id="questionsPhone" placeholder="1-800-555-0192"></label>
+            <label class="field">Hours / Note<input type="text" id="questionsHours" placeholder="Mon-Fri 9 AM to 5 PM EST"></label>
+          </div>
+          <div class="form-grid-3 mt-10">
+            <label class="field">Brand Name (Proof Block)<input type="text" id="brandName"></label>
+            <label class="field">Distributor Name<input type="text" id="distributorName"></label>
+            <label class="field">Distributor City / State<input type="text" id="distributorAddress"></label>
+          </div>
+        </section>
+      </div>
+
+      <aside class="sticky-col">
+        <section class="card">
+          <h2 class="card-title">Live Vector Drug Facts Preview <span class="badge ok" id="complianceBadge">READY</span></h2>
+          <div class="status-line" id="statusBanner">Loading preset...</div>
+          <div class="svg-stage mt-10" id="svgPreviewStage"></div>
+          <ul class="alert-list mt-10" id="complianceAlerts"></ul>
+          <div class="export-grid mt-12">
+            <button type="button" class="btn btn-primary" id="btnExportLetterPdf">Download US Letter Proof PDF (6" Ruler)</button>
+            <button type="button" class="btn btn-dark" id="btnExportThermalPdf">Download 4"x6" Thermal PDF</button>
+            <button type="button" class="btn" id="btnExportSvg">Download Vector SVG</button>
+            <button type="button" class="btn" id="btnExportPng">Download 300 DPI PNG</button>
+            <button type="button" class="btn" id="btnExportJson">Export JSON Backup</button>
+            <label class="btn file-btn">Import JSON Backup<input type="file" id="importJsonInput" accept=".json,application/json"></label>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+    <div>DrugLabel Local v1.0.1 · 100% Client-Side · Zero Formulation Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs?v=1.0.1"></script>
+</body>
+</html>

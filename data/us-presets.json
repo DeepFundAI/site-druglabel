@@ -1,0 +1,390 @@
+{
+  "version": "1.0.1",
+  "presets": [
+    {
+      "id": "spf30-sunscreen",
+      "label": "SPF 30 Mineral Sunscreen",
+      "state": {
+        "productName": "SPF 30 Mineral Sunscreen Lotion",
+        "netWeight": "3.4 fl oz (100 mL)",
+        "format": "standard-box",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "square",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-cosmetic",
+        "activeIngredients": [
+          {
+            "name": "Zinc oxide",
+            "strength": "20%",
+            "purpose": "Sunscreen"
+          }
+        ],
+        "uses": [
+          "helps prevent sunburn",
+          "if used as directed with other sun protection measures (see Directions), decreases the risk of skin cancer and early skin aging caused by the sun"
+        ],
+        "warnings": {
+          "route": "For external use only",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "",
+          "alert_choking": "",
+          "alert_liver": "",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "on damaged or broken skin",
+          "ask_doctor": "",
+          "ask_pharmacist": "",
+          "when_using": "keep out of eyes. Rinse with water to remove.",
+          "stop_use": "rash occurs",
+          "other_monograph": "",
+          "pregnancy": "",
+          "keep_out_children": "If product is swallowed, get medical help or contact a Poison Control Center right away."
+        },
+        "directions": [
+          {
+            "ageGroup": "General use",
+            "instruction": "apply liberally 15 minutes before sun exposure"
+          },
+          {
+            "ageGroup": "Reapplication",
+            "instruction": "reapply at least every 2 hours; use a water resistant sunscreen if swimming or sweating"
+          }
+        ],
+        "otherInfo": "Protect this product from excessive heat and direct sun. Store at 20°C to 25°C (68°F to 77°F).",
+        "inactiveIngredients": "water, caprylic/capric triglyceride, glycerin, C12-15 alkyl benzoate, cetyl alcohol, shea butter, tocopherol, xanthan gum",
+        "questionsHeading": "Questions?",
+        "questionsPhone": "1-800-555-0192",
+        "questionsHours": "Mon-Fri 9 AM to 5 PM EST",
+        "brandName": "ClearCoast Labs",
+        "distributorName": "ClearCoast Consumer Health LLC",
+        "distributorAddress": "Austin, TX 78701 USA"
+      }
+    },
+    {
+      "id": "hand-sanitizer-70",
+      "label": "70% Hand Sanitizer",
+      "state": {
+        "productName": "70% Ethyl Alcohol Hand Sanitizer Gel",
+        "netWeight": "8 fl oz (236 mL)",
+        "format": "standard-box",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "square",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-only",
+        "activeIngredients": [
+          {
+            "name": "Ethyl alcohol",
+            "strength": "70% v/v",
+            "purpose": "Antiseptic"
+          }
+        ],
+        "uses": [
+          "hand sanitizer to help reduce bacteria that potentially can cause disease",
+          "for use when soap and water are not available"
+        ],
+        "warnings": {
+          "route": "For external use only",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "Keep away from heat or flame.",
+          "alert_choking": "",
+          "alert_liver": "",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "in children less than 2 months of age; on open skin wounds",
+          "ask_doctor": "",
+          "ask_pharmacist": "",
+          "when_using": "keep out of eyes, ears, and mouth. In case of contact with eyes, rinse eyes thoroughly with water.",
+          "stop_use": "irritation or rash occurs. These may be signs of a serious condition.",
+          "other_monograph": "",
+          "pregnancy": "",
+          "keep_out_children": "If swallowed, get medical help or contact a Poison Control Center right away."
+        },
+        "directions": [
+          {
+            "ageGroup": "Adults & children 6+ yrs",
+            "instruction": "place enough product on hands to cover all surfaces; rub hands together until dry"
+          },
+          {
+            "ageGroup": "Children under 6 yrs",
+            "instruction": "supervise when using this product to avoid swallowing"
+          }
+        ],
+        "otherInfo": "Store between 15°C and 30°C (59°F to 86°F). Avoid freezing and excessive heat above 40°C (104°F).",
+        "inactiveIngredients": "aloe barbadensis leaf juice, carbomer, glycerin, tocopheryl acetate, triethanolamine, water",
+        "questionsHeading": "Questions?",
+        "questionsPhone": "1-800-555-0148",
+        "questionsHours": "Weekdays 8 AM to 6 PM CST",
+        "brandName": "ShieldPure OTC",
+        "distributorName": "ShieldPure Hygiene Inc.",
+        "distributorAddress": "Columbus, OH 43215 USA"
+      }
+    },
+    {
+      "id": "salicylic-acne-gel",
+      "label": "Salicylic 2% Acne Gel",
+      "state": {
+        "productName": "Salicylic Acid 2% Acne Treatment Gel",
+        "netWeight": "1.7 oz (48 g)",
+        "format": "standard-box",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "circle",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-cosmetic",
+        "activeIngredients": [
+          {
+            "name": "Salicylic acid",
+            "strength": "2%",
+            "purpose": "Acne medication"
+          }
+        ],
+        "uses": [
+          "for the treatment of acne",
+          "helps clear acne blemishes and allows skin to heal"
+        ],
+        "warnings": {
+          "route": "For external use only",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "",
+          "alert_choking": "",
+          "alert_liver": "",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "on broken skin or large areas of the body",
+          "ask_doctor": "",
+          "ask_pharmacist": "using other topical acne medications at the same time or right after use of this product",
+          "when_using": "skin irritation and dryness is more likely to occur if you use another topical acne medication at the same time",
+          "stop_use": "excessive skin irritation develops or increases",
+          "other_monograph": "",
+          "pregnancy": "",
+          "keep_out_children": "If swallowed, get medical help or contact a Poison Control Center right away."
+        },
+        "directions": [
+          {
+            "ageGroup": "Preparation",
+            "instruction": "clean the skin thoroughly before applying this product"
+          },
+          {
+            "ageGroup": "Application",
+            "instruction": "cover the entire affected area with a thin layer one to three times daily"
+          }
+        ],
+        "otherInfo": "Store at controlled room temperature 20°C ± 2°C.",
+        "inactiveIngredients": "water, propanediol, niacinamide, hamamelis virginiana water, sodium hydroxide, hydroxyethylcellulose, phenoxyethanol",
+        "questionsHeading": "Questions or comments?",
+        "questionsPhone": "1-800-555-0174",
+        "questionsHours": "Mon-Fri 9 AM to 5 PM PST",
+        "brandName": "DermaClear Botanicals",
+        "distributorName": "DermaClear Skincare Co.",
+        "distributorAddress": "Portland, OR 97205 USA"
+      }
+    },
+    {
+      "id": "menthol-pain-balm",
+      "label": "Menthol 4% Pain Balm",
+      "state": {
+        "productName": "Menthol 4% + Camphor 3% Topical Pain Balm",
+        "netWeight": "2.0 oz (56 g)",
+        "format": "standard-box",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "square",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-only",
+        "activeIngredients": [
+          {
+            "name": "Menthol",
+            "strength": "4%",
+            "purpose": "Topical analgesic"
+          },
+          {
+            "name": "Camphor",
+            "strength": "3%",
+            "purpose": "Topical analgesic"
+          }
+        ],
+        "uses": [
+          "for the temporary relief of minor aches and pains of muscles and joints associated with simple backache, arthritis, strains, bruises, and sprains"
+        ],
+        "warnings": {
+          "route": "For external use only",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "",
+          "alert_choking": "",
+          "alert_liver": "",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "on wounds or damaged skin; with a heating pad",
+          "ask_doctor": "",
+          "ask_pharmacist": "",
+          "when_using": "avoid contact with eyes or mucous membranes; do not bandage tightly",
+          "stop_use": "condition worsens, symptoms persist for more than 7 days, or clear up and occur again within a few days",
+          "other_monograph": "",
+          "pregnancy": "ask a health professional before use.",
+          "keep_out_children": "If swallowed, get medical help or contact a Poison Control Center right away."
+        },
+        "directions": [
+          {
+            "ageGroup": "Adults & children 12+ yrs",
+            "instruction": "apply to affected area not more than 3 to 4 times daily"
+          },
+          {
+            "ageGroup": "Children under 12 yrs",
+            "instruction": "ask a doctor"
+          }
+        ],
+        "otherInfo": "Store in a cool dry place below 25°C (77°F). Close cap tightly.",
+        "inactiveIngredients": "beeswax, butyrospermum parkii butter, eucalyptus globulus leaf oil, helianthus annuus seed oil, tocopherol",
+        "questionsHeading": "Questions?",
+        "questionsPhone": "1-800-555-0131",
+        "questionsHours": "Mon-Fri 8:30 AM to 5 PM EST",
+        "brandName": "RidgeRelief OTC",
+        "distributorName": "RidgeRelief Wellness LLC",
+        "distributorAddress": "Denver, CO 80202 USA"
+      }
+    },
+    {
+      "id": "acetaminophen-500",
+      "label": "Acetaminophen 500 mg (Two-Panel)",
+      "state": {
+        "productName": "Acetaminophen 500 mg Extra Strength Caplets",
+        "netWeight": "100 Caplets",
+        "format": "two-panel",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "square",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-only",
+        "activeIngredients": [
+          {
+            "name": "Acetaminophen",
+            "strength": "500 mg (in each caplet)",
+            "purpose": "Pain reliever/fever reducer"
+          }
+        ],
+        "uses": [
+          "temporarily relieves minor aches and pains due to: the common cold, headache, backache, minor pain of arthritis, toothache, muscular aches, premenstrual and menstrual cramps",
+          "temporarily reduces fever"
+        ],
+        "warnings": {
+          "route": "",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "",
+          "alert_choking": "",
+          "alert_liver": "This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours, with other drugs containing acetaminophen, or 3 or more alcoholic drinks every day while using this product.",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "with any other drug containing acetaminophen (prescription or nonprescription); if you are allergic to acetaminophen or any of the inactive ingredients in this product",
+          "ask_doctor": "liver disease",
+          "ask_pharmacist": "taking the blood thinning drug warfarin",
+          "when_using": "do not exceed recommended dose",
+          "stop_use": "pain gets worse or lasts more than 10 days; fever gets worse or lasts more than 3 days; new symptoms occur; redness or swelling is present",
+          "other_monograph": "",
+          "pregnancy": "ask a health professional before use.",
+          "keep_out_children": "Overdose warning: In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222)."
+        },
+        "directions": [
+          {
+            "ageGroup": "Adults & children 12 yrs & over",
+            "instruction": "take 2 caplets every 6 hours while symptoms last; do not take more than 6 caplets in 24 hours unless directed by a doctor"
+          },
+          {
+            "ageGroup": "Children 6 to under 12 yrs",
+            "instruction": "ask a doctor before use; use pediatric strength formulation"
+          },
+          {
+            "ageGroup": "Children under 6 yrs",
+            "instruction": "do not use this adult strength product"
+          }
+        ],
+        "otherInfo": "Store at 20°C to 25°C (68°F to 77°F). Do not use if printed safety seal under cap is broken or missing.",
+        "inactiveIngredients": "carnauba wax, corn starch, hypromellose, magnesium stearate, polyethylene glycol, povidone, pregelatinized starch, sodium starch glycolate, stearic acid",
+        "questionsHeading": "Questions or comments?",
+        "questionsPhone": "1-800-555-0199",
+        "questionsHours": "Mon-Fri 8 AM to 8 PM EST",
+        "brandName": "Meridian OTC Pharma",
+        "distributorName": "Meridian OTC Pharma Inc.",
+        "distributorAddress": "Raleigh, NC 27601 USA"
+      }
+    },
+    {
+      "id": "hydrocortisone-1",
+      "label": "Hydrocortisone 1% (Modified)",
+      "state": {
+        "productName": "Hydrocortisone 1% Anti-Itch Cream",
+        "netWeight": "0.5 oz (14 g) Travel Tube",
+        "format": "modified-small",
+        "templateId": "thermal-4x6",
+        "bulletStyle": "square",
+        "borderlessContrast": false,
+        "inactiveMode": "drug-only",
+        "activeIngredients": [
+          {
+            "name": "Hydrocortisone",
+            "strength": "1%",
+            "purpose": "Anti-itch"
+          }
+        ],
+        "uses": [
+          "temporarily relieves itching associated with minor skin irritations, inflammation, and rashes due to eczema, insect bites, poison ivy, soaps, and detergents"
+        ],
+        "warnings": {
+          "route": "For external use only",
+          "alert_reyes": "",
+          "alert_allergy": "",
+          "alert_asthma": "",
+          "alert_flammable": "",
+          "alert_choking": "",
+          "alert_liver": "",
+          "alert_stomach": "",
+          "alert_sore_throat": "",
+          "alert_dosage": "",
+          "alert_std": "",
+          "do_not_use": "for the treatment of diaper rash; in the genital area if you have a vaginal discharge",
+          "ask_doctor": "",
+          "ask_pharmacist": "",
+          "when_using": "avoid contact with the eyes; do not exceed recommended dosage unless directed by a doctor",
+          "stop_use": "condition worsens, symptoms persist for more than 7 days, or rectal bleeding occurs",
+          "other_monograph": "",
+          "pregnancy": "",
+          "keep_out_children": "If swallowed, get medical help or contact a Poison Control Center right away."
+        },
+        "directions": [
+          {
+            "ageGroup": "Adults & children 2+ yrs",
+            "instruction": "apply to affected area not more than 3 to 4 times daily"
+          },
+          {
+            "ageGroup": "Children under 2 yrs",
+            "instruction": "ask a doctor"
+          }
+        ],
+        "otherInfo": "Store at 20°C to 25°C (68°F to 77°F).",
+        "inactiveIngredients": "cetostearyl alcohol, glycerin, methylparaben, mineral oil, petrolatum, propylene glycol, purified water, white wax",
+        "questionsHeading": "Questions?",
+        "questionsPhone": "1-800-555-0162",
+        "questionsHours": "Mon-Fri 9 AM to 5 PM EST",
+        "brandName": "CalmDerm OTC",
+        "distributorName": "CalmDerm Health Products LLC",
+        "distributorAddress": "Minneapolis, MN 55402 USA"
+      }
+    }
+  ]
+}

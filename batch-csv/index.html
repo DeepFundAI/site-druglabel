@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV OTC Drug Facts Labels for Avery 5164 & 4x6 Thermal</title>
+  <meta name="description" content="Convert up to 100 OTC drug CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or 4x6 thermal vector PDFs with zero upload.">
+  <link rel="canonical" href="https://druglabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV OTC Drug Facts Labels for Avery 5164 & 4x6 Thermal">
+  <meta property="og:description" content="Convert up to 100 OTC drug CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or 4x6 thermal vector PDFs with zero upload.">
+  <meta property="og:url" content="https://druglabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV OTC Drug Facts Labels for Avery 5164 & 4x6 Thermal">
+  <meta name="twitter:description" content="Convert up to 100 OTC drug CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or 4x6 thermal vector PDFs with zero upload.">
+  <meta name="twitter:image" content="https://druglabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/druglabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DrugLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://druglabel.deepfundai.com/batch-csv/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Convert up to 100 OTC drug CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or 4x6 thermal vector PDFs with zero upload."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">DL</span>
+        <span>
+          <span class="brand-title">DrugLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 201.66 OTC Drug Facts Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">OTC Workbench</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="../fda-otc-guide/">21 CFR 201.66 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>Offline Batch CSV OTC Drug Facts Studio (Up to 100 SKUs Free)</h1>
+        <p>Parse local OTC CSV spreadsheets into multi-page US Letter Avery 5163 (10-Up), Avery 5164 (6-Up), or 4"x6" Thermal Roll vector PDFs with zero server upload.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">100 Rows Free Offline</span>
+        <span class="badge ok">Formula-Injection Safe CSV</span>
+        <span class="badge neutral">WinAnsi Vector PDF</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">1. Shared Brand, Distributor &amp; Questions Header (Merges Dynamically — Never Resets Parsed Queue)</h2>
+      <div class="form-grid-3">
+        <label class="field">Shared Brand Name<input type="text" id="batchBrandName" placeholder="ClearCoast Labs"></label>
+        <label class="field">Shared Distributor Name<input type="text" id="batchDistName" placeholder="ClearCoast Consumer Health LLC"></label>
+        <label class="field">Shared Distributor Address<input type="text" id="batchDistAddr" placeholder="Austin, TX 78701 USA"></label>
+        <label class="field">Shared Questions Phone<input type="text" id="batchPhone" placeholder="1-800-555-0192"></label>
+        <label class="field">Shared Questions Hours<input type="text" id="batchHours" placeholder="Mon-Fri 9 AM to 5 PM EST"></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Load Sample Pack, Upload Local CSV, or Paste Rows <span class="badge ok" id="batchQueueBadge">READY</span></h2>
+      <div class="chip-group" id="csvSampleChips"></div>
+      <div class="check-row mt-8">
+        <button type="button" class="btn btn-sm" id="btnDownloadTemplate">Download Blank CSV Template</button>
+        <label class="btn btn-sm file-btn">Upload Local CSV File<input type="file" id="csvFileInput" accept=".csv,text/csv"></label>
+        <button type="button" class="btn btn-primary btn-sm" id="btnParseCsv">Parse CSV Queue</button>
+      </div>
+      <textarea class="csv-box mt-10" id="csvTextarea" aria-label="OTC Batch CSV Data"></textarea>
+      <div class="status-line mt-10" id="batchStatusBanner">Ready to parse CSV.</div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">3. Print Imposition Template &amp; Batch Validation Queue</h2>
+      <div class="chip-group">
+        <button type="button" class="chip" data-batch-tpl="avery-5163">Avery 5163 (10-Up, 4"x2")</button>
+        <button type="button" class="chip active" data-batch-tpl="avery-5164">Avery 5164 (6-Up, 4"x3.33")</button>
+        <button type="button" class="chip" data-batch-tpl="thermal-4x6">4"x6" Thermal Roll (1/Page)</button>
+        <button type="button" class="btn btn-primary" id="btnExportBatchPdf">Download Batch Vector PDF</button>
+      </div>
+      <div class="status-line mt-10" id="batchTemplateNotice">Checking template fit...</div>
+      <div class="table-wrap mt-10">
+        <table class="data-table">
+          <thead>
+            <tr><th>Row</th><th>Product &amp; Net Weight</th><th>Active Ingredients (A-Z)</th><th>Format</th><th>Directions</th><th>Status</th></tr>
+          </thead>
+          <tbody id="batchPreviewBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Formatting & prepress utility only — not FDA approval, monograph review, or SPL regulatory filing advice.</div>
+    <div>DrugLabel Local v1.0.1 · 100% Client-Side · Zero Formulation Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs?v=1.0.1"></script>
+</body>
+</html>
